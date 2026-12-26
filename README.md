@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=florianwip&theme=transparent" alt="florianwip" /></a> </p>
 
-- 🔭 I’m currently working on **a project to practise kotlin**
+- 🔭 I’m currently working on **ktDeck**
 
 - 🌱 I’m currently learning **kotlin**
 
